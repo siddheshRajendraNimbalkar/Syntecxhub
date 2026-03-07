@@ -1,1 +1,1 @@
-project link : https://github.com/siddheshRajendraNimbalkar/NetflixMovieRecommendationProject
+project link : https://github.com/siddheshRajendraNimbalkar/ML/tree/main/SpamOrNot
